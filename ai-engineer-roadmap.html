@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garland AI Engineer Roadmap — Become an AI Engineer (2026)</title>
+<!-- Garland AI Engineer Roadmap v1.3.2 — single file, no external requests -->
+<style>
+:root{--navy:#14365d;--teal:#0f766e;--teal-dark:#0b5e57;--gold:#f5b301;--bg:#f4f6f8;--text:#1b2a3a;--muted:#5a6b7c;--border:#d8e0e8}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.55;color:var(--text);background:var(--bg)}
+.wrap{max-width:920px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+header{background:var(--navy);color:#fff;padding:22px 18px 18px}
+header .brand{font-size:15px;letter-spacing:2px;color:var(--gold);font-weight:bold}
+header h1{margin:8px 0 6px;font-size:26px;line-height:1.25}
+header h1 .version-badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:bold;border-radius:20px;padding:3px 12px;font-size:14px;vertical-align:middle;margin-left:8px}
+header p{margin:0;color:#c7d6e2}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px;border-bottom:2px solid var(--teal);background:#fff}
+nav button{font-size:16px;font-weight:bold;padding:9px 14px;border:1px solid var(--border);background:#fff;border-radius:8px;cursor:pointer;color:var(--navy)}
+nav button.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+main{padding:16px 14px 24px}
+.page{display:none}
+.page.active{display:block}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin:14px 0}
+.card h2{margin-top:0;color:var(--navy);font-size:22px}
+.card h3{color:var(--teal-dark);margin-bottom:6px}
+.hint{background:#fff8e1;border-left:5px solid var(--gold);padding:12px;border-radius:8px;margin:12px 0}
+.why{background:#e6f2f2;border-left:5px solid var(--teal);padding:12px;border-radius:8px;margin:12px 0}
+.note{background:#fdf0f0;border-left:5px solid #b42318;padding:12px;border-radius:8px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{border:1px solid var(--border);padding:9px 7px;text-align:left;vertical-align:top}
+th{background:var(--navy);color:#fff}
+tr:nth-child(even){background:#f4f8f5}
+.tablewrap{overflow-x:auto}
+button.big,select,input{font-size:18px;padding:12px;border-radius:10px;border:2px solid var(--teal);width:100%;margin:8px 0;background:#fff;color:var(--text)}
+button.big{background:var(--teal);color:#fff;font-weight:bold;cursor:pointer;min-height:56px}
+button.big:hover{background:var(--teal-dark)}
+button.big.gold{background:var(--gold);color:var(--navy);border-color:#c79a00}
+button.big.ghost{background:#fff;color:var(--navy);border-color:var(--border)}
+label.skill{display:block;border:1px solid var(--border);border-radius:10px;padding:12px;margin:8px 0;cursor:pointer}
+label.skill input{width:auto;margin-right:10px}
+.progress{height:22px;background:#e8eef2;border-radius:12px;overflow:hidden;margin:10px 0}
+.progress>div{height:100%;background:var(--teal);width:0%}
+footer{padding:16px;border-top:1px solid var(--border);color:var(--muted);font-size:15px}
+.bottomnav{position:sticky;bottom:0;background:var(--navy);display:flex;gap:6px;padding:10px}
+.bottomnav button{flex:1;font-size:15px;font-weight:bold;padding:11px 4px;border:1px solid #2a4a6b;background:var(--navy);color:#fff;border-radius:8px;cursor:pointer}
+.bottomnav button.active{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.toast{background:var(--navy);color:#fff;padding:10px 14px;border-radius:8px;margin:10px 0;display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">GARLAND &bull; AUSTRALIA</div>
+<h1>AI Engineer Roadmap <span class="version-badge">v1.3.2 &bull; US$49 one-off</span></h1>
+<p>A practical guide to becoming an AI engineer in 2026 — step by step, with a plan you can follow.</p>
+</header>
+<nav id="topnav" aria-label="Pages">
+<button data-page="home" class="active">Home</button>
+<button data-page="roadmap">Roadmap</button>
+<button data-page="plan">Week-by-week</button>
+<button data-page="skills">Skills checklist</button>
+<button data-page="projects">Projects</button>
+<button data-page="interviews">Interviews</button>
+<button data-page="help">Help</button>
+</nav>
+<main>
+<div class="toast" id="toast" role="status"></div>
+
+<section class="page active" id="page-home">
+<div class="card">
+<h2>Start here</h2>
+<p>An AI engineer builds things with AI: apps that call a language model, search over your own documents, tools that take actions, and systems you can deploy and keep running. You do not need a PhD. You need solid Python, a working understanding of machine learning, and a portfolio that proves you can ship.</p>
+<p><strong>How long?</strong> About 6 months at 10&ndash;15 hours a week, if you follow the plan and build as you learn. Faster if you already code. Slower is fine — steady beats rushed.</p>
+<div class="why"><strong>Why Garland:</strong> one file, works offline, no account, no subscription, US$49 one-off. Simple, readable, yours to keep. It does not beat big course platforms on video lessons or scale — it wins on being a clear plan you can follow and tick off.</div>
+</div>
+<div class="card">
+<h2>Your progress</h2>
+<p id="progressText">0 of 25 skills ticked — 0% complete.</p>
+<div class="progress"><div id="progressBar"></div></div>
+<button class="big" data-goto="skills">Open the skills checklist</button>
+<button class="big gold" data-goto="plan">See the 26-week plan</button>
+</div>
+<div class="card">
+<h2>The 8 stages</h2>
+<ol>
+<li><strong>Python</strong> — write real programs, not just tutorials.</li>
+<li><strong>ML basics</strong> — how models learn, and how to judge them.</li>
+<li><strong>LLMs</strong> — prompts, context, tokens, and calling an API.</li>
+<li><strong>RAG</strong> — search over your own documents.</li>
+<li><strong>Agents</strong> — tools, memory, and multi-step work.</li>
+<li><strong>APIs</strong> — wrap it in a real service.</li>
+<li><strong>Deployment</strong> — ship it, watch it, keep it running.</li>
+<li><strong>Portfolio &amp; interviews</strong> — prove it, then talk about it well.</li>
+</ol>
+<button class="big" data-goto="roadmap">Read the full roadmap</button>
+</div>
+</section>
+
+<section class="page" id="page-roadmap">
+<div class="card">
+<h2>Stage 1 — Python (Weeks 1&ndash;4)</h2>
+<p>Learn Python properly: variables, loops, functions, files, errors, and virtual environments. Then learn the libraries you will use every day: requests for APIs, pandas for tables, and a little SQL. Build a small script every week — a file renamer, a CSV cleaner, a price checker. If you can read and fix your own code, you are ready for the next stage.</p>
+<h3>Done when you can:</h3>
+<p>Write a 200-line program from scratch, handle errors without crashing, and explain what every part does.</p>
+</div>
+<div class="card">
+<h2>Stage 2 — ML basics (Weeks 5&ndash;8)</h2>
+<p>Learn what a model is: training data, features, a prediction, and a score. Learn the honest words — overfitting, train/test split, precision, recall — and when a simple rule beats a fancy model. Use scikit-learn on small, real datasets. Do not start with deep learning; start with understanding.</p>
+<h3>Done when you can:</h3>
+<p>Train a classifier, measure it on data it has never seen, and say plainly where it fails.</p>
+</div>
+<div class="card">
+<h2>Stage 3 — LLMs (Weeks 9&ndash;12)</h2>
+<p>Learn how large language models work at a practical level: tokens, context windows, temperature, and system prompts. Learn to call an API safely — your key stays on your own computer or server, never in a public page. Learn prompt patterns: give the model a role, examples, and a clear output format. Learn the limit that matters most: models can invent facts, so check anything important.</p>
+<h3>Done when you can:</h3>
+<p>Build a chat app that answers from a short FAQ, with a clear fallback when it does not know.</p>
+</div>
+<div class="card">
+<h2>Stage 4 — RAG (Weeks 13&ndash;16)</h2>
+<p>RAG means retrieval-augmented generation: search your own documents first, then let the model answer from what it found. Learn embeddings, vector search, chunking, and how to show sources. This is the skill most real AI engineer jobs actually use — a chatbot over company documents, not a new model.</p>
+<h3>Done when you can:</h3>
+<p>Ask a question about your own files and get an answer with the source document named.</p>
+</div>
+<div class="card">
+<h2>Stage 5 — Agents (Weeks 17&ndash;19)</h2>
+<p>Agents are programs that plan, use tools, and check their own work. Learn tool calling, memory, and guardrails: what the agent may do, what it must ask a human about, and how to stop it going in circles. Start with one tool and one clear task. Add more only when the first one works.</p>
+<h3>Done when you can:</h3>
+<p>Build an agent that reads a task, uses a tool, and reports what it did — with a human able to stop it.</p>
+</div>
+<div class="card">
+<h2>Stage 6 — APIs (Weeks 20&ndash;21)</h2>
+<p>Learn to wrap your work in an API: a small web service with clear endpoints, input checks, and honest error messages. Learn auth the simple way — a key on the server, never in the browser. Learn logging, so you can see what happened when something breaks.</p>
+<h3>Done when you can:</h3>
+<p>Run a service on your own computer that another program can call, and explain every endpoint.</p>
+</div>
+<div class="card">
+<h2>Stage 7 — Deployment (Weeks 22&ndash;24)</h2>
+<p>Learn to ship: a container, a hosted service, environment variables for keys, and basic monitoring. Learn the costs — API calls and hosting are not free — and how to set a limit. Learn to update without breaking what already works.</p>
+<h3>Done when you can:</h3>
+<p>Put a working app online that a friend can use, and fix it when it breaks.</p>
+</div>
+<div class="card">
+<h2>Stage 8 — Portfolio &amp; interviews (Weeks 25&ndash;26)</h2>
+<p>Pick your best three projects. Write a short README for each: the problem, what you built, what you learned, and what you would do next. Practise talking about them out loud. Learn the interview basics: explain a system, debug a failing prompt, and design a small RAG app on a whiteboard.</p>
+<h3>Done when you can:</h3>
+<p>Show three working projects and explain each one in two minutes.</p>
+</div>
+<button class="big" data-goto="home">&larr; Back to Home</button>
+</section>
+
+<section class="page" id="page-plan">
+<div class="card">
+<h2>26-week plan — 10&ndash;15 hours a week</h2>
+<p>Pick a week, do the work, tick it off. If life gets in the way, repeat the week — do not skip it.</p>
+<div class="tablewrap"><table>
+<tr><th>Weeks</th><th>Focus</th><th>Build this</th></tr>
+<tr><td>1&ndash;2</td><td>Python basics</td><td>A file renamer and a CSV cleaner</td></tr>
+<tr><td>3&ndash;4</td><td>APIs and data</td><td>A script that calls a public API and saves the results</td></tr>
+<tr><td>5&ndash;6</td><td>ML basics</td><td>A classifier on a small dataset, with a score</td></tr>
+<tr><td>7&ndash;8</td><td>Judging models</td><td>Compare two models and write up which is better, and why</td></tr>
+<tr><td>9&ndash;10</td><td>LLM basics</td><td>A chat app with a clear fallback answer</td></tr>
+<tr><td>11&ndash;12</td><td>Prompting well</td><td>A prompt pack for one real task, with examples</td></tr>
+<tr><td>13&ndash;14</td><td>RAG — search</td><td>Search over your own documents</td></tr>
+<tr><td>15&ndash;16</td><td>RAG — answers</td><td>Answers with sources named</td></tr>
+<tr><td>17&ndash;18</td><td>Agents — tools</td><td>An agent with one tool and a stop button</td></tr>
+<tr><td>19</td><td>Agents — guardrails</td><td>Rules for what the agent may and may not do</td></tr>
+<tr><td>20&ndash;21</td><td>APIs</td><td>Your RAG app as a real API service</td></tr>
+<tr><td>22&ndash;23</td><td>Deployment</td><td>Your app online, with a spending limit</td></tr>
+<tr><td>24</td><td>Fix and polish</td><td>Fix bugs, write READMEs, tidy the code</td></tr>
+<tr><td>25&ndash;26</td><td>Portfolio &amp; interviews</td><td>Three projects, three two-minute talks</td></tr>
+</table></div>
+</div>
+<div class="card">
+<h2>Week picker</h2>
+<p>Choose a week to see what to focus on.</p>
+<select id="weekSelect">
+<option value="">Choose a week&hellip;</option>
+<option value="1">Week 1 — Python basics</option>
+<option value="5">Week 5 — ML basics</option>
+<option value="9">Week 9 — LLM basics</option>
+<option value="13">Week 13 — RAG search</option>
+<option value="17">Week 17 — Agents and tools</option>
+<option value="20">Week 20 — APIs</option>
+<option value="22">Week 22 — Deployment</option>
+<option value="25">Week 25 — Portfolio and interviews</option>
+</select>
+<p id="weekOutput">Pick a week above.</p>
+</div>
+<button class="big" data-goto="home">&larr; Back to Home</button>
+</section>
+
+<section class="page" id="page-skills">
+<div class="card">
+<h2>Skills checklist — 25 skills</h2>
+<p>Tick a skill when you can do it, not just when you have read about it. Your progress is shown on the Home page. Nothing is saved — this page is for your own use, on your own computer.</p>
+<p id="progressText2">0 of 25 skills ticked — 0% complete.</p>
+<div class="progress"><div id="progressBar2"></div></div>
+<div id="skillList"></div>
+<button class="big ghost" id="resetSkills">Reset checklist</button>
+</div>
+<button class="big" data-goto="home">&larr; Back to Home</button>
+</section>
+
+<section class="page" id="page-projects">
+<div class="card">
+<h2>Project ideas — build these, in order</h2>
+<p>Each project proves a skill an employer can check. Finish one before starting the next.</p>
+</div>
+<div class="card">
+<h2>1. FAQ chatbot</h2>
+<p>A chatbot that answers from a short FAQ list, with a clear fallback when it does not know. <strong>Proves:</strong> Python, prompts, honest limits.</p>
+<button class="big" data-project="FAQ chatbot">Mark as started</button>
+</div>
+<div class="card">
+<h2>2. Document search (RAG)</h2>
+<p>Search your own documents and answer with the source named. <strong>Proves:</strong> embeddings, vector search, RAG.</p>
+<button class="big" data-project="Document search (RAG)">Mark as started</button>
+</div>
+<div class="card">
+<h2>3. Agent with one tool</h2>
+<p>An agent that reads a task, uses one tool, and reports what it did — with a human able to stop it. <strong>Proves:</strong> tool calling, guardrails.</p>
+<button class="big" data-project="Agent with one tool">Mark as started</button>
+</div>
+<div class="card">
+<h2>4. API service</h2>
+<p>Your RAG app as a real API service, with input checks and error messages. <strong>Proves:</strong> APIs, logging, auth basics.</p>
+<button class="big" data-project="API service">Mark as started</button>
+</div>
+<div class="card">
+<h2>5. Deployed app</h2>
+<p>A working app online that a friend can use, with a spending limit set. <strong>Proves:</strong> deployment, monitoring, costs.</p>
+<button class="big" data-project="Deployed app">Mark as started</button>
+</div>
+<p id="projectOutput">No project marked yet.</p>
+<button class="big" data-goto="home">&larr; Back to Home</button>
+</section>
+
+<section class="page" id="page-interviews">
+<div class="card">
+<h2>Interview prep</h2>
+<p>Most AI engineer interviews are not about memorising facts. They are about explaining a system, fixing a broken prompt, and designing something small on the spot. Practise out loud.</p>
+</div>
+<div class="card">
+<h2>Practice question 1</h2>
+<p><strong>“Explain RAG to a non-technical manager in one minute.”</strong></p>
+<button class="big" data-answer="a1">Show a good answer</button>
+<p id="a1" style="display:none">“We search the company documents first, then the AI answers only from what it found, and it names the source. That way it does not invent facts, and you can check its work.”</p>
+</div>
+<div class="card">
+<h2>Practice question 2</h2>
+<p><strong>“Your chatbot keeps inventing prices. What do you do?”</strong></p>
+<button class="big" data-answer="a2">Show a good answer</button>
+<p id="a2" style="display:none">“Stop letting it answer prices from memory. Make it look the price up first, and if it cannot find it, say ‘I don’t know — here is who to ask.’ Then test it with prices that are not in the data.”</p>
+</div>
+<div class="card">
+<h2>Practice question 3</h2>
+<p><strong>“Design a support chatbot for a small shop.”</strong></p>
+<button class="big" data-answer="a3">Show a good answer</button>
+<p id="a3" style="display:none">“Start with the FAQ and opening hours. Add search over the shop’s own help pages. Keep a human in the loop for refunds and complaints. Log every question it cannot answer, and fix the top five each week.”</p>
+</div>
+<div class="card">
+<h2>Before the interview</h2>
+<ul>
+<li>Read your own project READMEs again — you will be asked about them.</li>
+<li>Know your numbers: how many documents, how fast, what it costs.</li>
+<li>Be honest about what you did not do. “I haven’t done that yet” is a good answer.</li>
+<li>Ask what the team actually builds, and what a good first month looks like.</li>
+</ul>
+</div>
+<button class="big" data-goto="home">&larr; Back to Home</button>
+</section>
+
+<section class="page" id="page-help">
+<div class="card">
+<h2>Help — how to use this guide</h2>
+<p>Start on Home, read the Roadmap, then follow the week-by-week plan. Tick skills as you can do them. Build the five projects in order. Use Interviews when you are ready to apply.</p>
+<div class="hint"><strong>Stuck?</strong> Make the problem smaller. If a project is too big, build half of it. If a concept is unclear, explain it out loud in your own words — the gap will show itself.</div>
+</div>
+<div class="card">
+<h2>What this guide is, and is not</h2>
+<p>This is a study plan and a checklist. It is not a course, not a certificate, and not a job guarantee. No guide can promise you a job — only your work, your portfolio, and the jobs available at the time can do that.</p>
+<p>Resource names are mentioned in general terms only — for example, Python’s own documentation, scikit-learn’s guides, and the documentation of the LLM provider you choose. No course is endorsed, and there are no affiliate links. Choose the resources that suit how you learn, and check their price and terms yourself before paying for anything.</p>
+<div class="note"><strong>Stay safe:</strong> never put an API key in a public page or a shared file. Keep keys on your own computer or server, set a spending limit, and check anything an AI says before you rely on it.</div>
+</div>
+<div class="why"><strong>Why Garland:</strong> one file, works offline, no account, no subscription, US$49 one-off. Simple, readable, yours to keep.</div>
+<button class="big" data-goto="home">&larr; Back to Home</button>
+</section>
+</main>
+<div class="bottomnav" id="bottomnav">
+<button data-page="home" class="active">Home</button>
+<button data-page="roadmap">Roadmap</button>
+<button data-page="plan">Plan</button>
+<button data-page="skills">Skills</button>
+<button data-page="projects">Projects</button>
+<button data-page="interviews">Interviews</button>
+</div>
+<footer>Garland AI Engineer Roadmap v1.3.2 — US$49 one-off. A study plan and checklist, not a course, certificate, or job guarantee. No API keys included. Bring your own accounts and models.</footer>
+</div>
+<script>
+var skills=[
+"Write a Python program from scratch","Use virtual environments","Call an API and handle errors",
+"Clean and explore a table of data","Write a little SQL","Train a classifier with scikit-learn",
+"Split data into train and test","Measure precision and recall","Explain overfitting in plain words",
+"Explain tokens and context windows","Call an LLM API safely","Write a system prompt with examples",
+"Give a model a clear output format","Spot when a model invents a fact","Build embeddings and search them",
+"Chunk documents sensibly","Build a RAG answer with sources","Judge RAG answers honestly",
+"Give an agent one tool","Add guardrails and a stop","Wrap work in an API",
+"Log what a service does","Deploy an app online","Set a spending limit","Explain three projects in two minutes each"
+];
+var skillList=document.getElementById("skillList");
+skills.forEach(function(s,i){
+  var label=document.createElement("label");
+  label.className="skill";
+  var box=document.createElement("input");
+  box.type="checkbox";
+  box.addEventListener("change",updateProgress);
+  label.appendChild(box);
+  label.appendChild(document.createTextNode(s));
+  skillList.appendChild(label);
+});
+function updateProgress(){
+  var boxes=skillList.querySelectorAll("input");
+  var done=0;
+  boxes.forEach(function(b){if(b.checked){done++;}});
+  var pct=Math.round(done/skills.length*100);
+  var text=done+" of "+skills.length+" skills ticked — "+pct+"% complete.";
+  document.getElementById("progressText").textContent=text;
+  document.getElementById("progressText2").textContent=text;
+  document.getElementById("progressBar").style.width=pct+"%";
+  document.getElementById("progressBar2").style.width=pct+"%";
+}
+document.getElementById("resetSkills").addEventListener("click",function(){
+  skillList.querySelectorAll("input").forEach(function(b){b.checked=false;});
+  updateProgress();
+  showToast("Checklist reset.");
+});
+function showPage(name){
+  document.querySelectorAll(".page").forEach(function(p){p.classList.remove("active");});
+  var page=document.getElementById("page-"+name);
+  if(page){page.classList.add("active");}
+  document.querySelectorAll("[data-page]").forEach(function(b){
+    b.classList.toggle("active",b.getAttribute("data-page")===name);
+  });
+  showToast("Opened "+name+" page.");
+  window.scrollTo(0,0);
+}
+function showToast(msg){
+  var t=document.getElementById("toast");
+  t.textContent=msg;
+  t.style.display="block";
+}
+document.querySelectorAll("[data-page]").forEach(function(b){
+  b.addEventListener("click",function(){showPage(b.getAttribute("data-page"));});
+});
+document.querySelectorAll("[data-goto]").forEach(function(b){
+  b.addEventListener("click",function(){showPage(b.getAttribute("data-goto"));});
+});
+var weekNotes={
+"1":"Weeks 1–2: Python basics. Write a small script every day. Focus: loops, functions, files, errors.",
+"5":"Weeks 5–6: ML basics. Train a classifier, measure it on unseen data, and write down where it fails.",
+"9":"Weeks 9–10: LLM basics. Build a chat app with a clear fallback answer when it does not know.",
+"13":"Weeks 13–14: RAG search. Search over your own documents and check the results by hand.",
+"17":"Weeks 17–18: Agents and tools. One tool, one clear task, and a stop button a human can use.",
+"20":"Weeks 20–21: APIs. Wrap your RAG app as a service with input checks and honest errors.",
+"22":"Weeks 22–23: Deployment. Put your app online, set a spending limit, and watch it for a week.",
+"25":"Weeks 25–26: Portfolio and interviews. Three projects, three two-minute talks, practised out loud."
+};
+document.getElementById("weekSelect").addEventListener("change",function(){
+  var v=this.value;
+  document.getElementById("weekOutput").textContent=v?weekNotes[v]:"Pick a week above.";
+});
+document.querySelectorAll("[data-project]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var name=b.getAttribute("data-project");
+    document.getElementById("projectOutput").textContent="Started: "+name+" — build it, then move to the next one.";
+    showToast("Started: "+name);
+  });
+});
+document.querySelectorAll("[data-answer]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var el=document.getElementById(b.getAttribute("data-answer"));
+    el.style.display=el.style.display==="none"?"block":"none";
+  });
+});
+updateProgress();
+</script>
+</body>
+</html>
