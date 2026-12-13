@@ -75,7 +75,7 @@ other APIs a learner meets on this roadmap.
 
 - **This guide does not beat Gemini — or any big platform — on raw
   capability, model size, or scale.** It is a study plan, not a
-  model. Garland wins on being a clear, simple, one-off plan you can
+  model. Xgo wins on being a clear, simple, one-off plan you can
   follow and tick off.
 - This guide is not a course, certificate, or job guarantee — and
   neither is trying Gemini. Practice, projects and interviews are

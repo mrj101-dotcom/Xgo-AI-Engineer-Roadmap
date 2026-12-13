@@ -1,7 +1,7 @@
-# Garland AI Engineer Roadmap — Become an AI Engineer (2026)
+# Xgo AI Engineer Roadmap — Become an AI Engineer (2026)
 
 **Version:** v1.3.2
-**Price:** US$49 one-off
+**Price:** US$19 one-off
 **What it is:** A single-file HTML guide and roadmap app for becoming an AI engineer in 2026. Original guidance, inspired by Code Head's video "A Practical Guide To Becoming An AI Engineer (2026)" — not a copy of its script or text.
 
 **What's new in v1.3.2 (Dec 2026):** Google Gemini (hosted) added to `API.md` and `config.example.json` — the correct `generateContent` API, `gemini-3.8-flash`, base `https://generativelanguage.googleapis.com/v1beta`, with an empty placeholder key only. Gemini 3 update: default model `gemini-3.8-flash`, pro option `gemini-3-pro`. Live use needs the buyer's own `GEMINI_API_KEY` from Google AI Studio. The guide itself still works offline and connects to nothing.
@@ -36,7 +36,7 @@ in `API.md`; example settings are in `config.example.json` under
 No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro. Updated Dec 2026.
 
 Honest limits: this guide does **not** beat Gemini on raw capability,
-model size, or scale. It is a study plan, not a model. Garland wins
+model size, or scale. It is a study plan, not a model. Xgo wins
 on being a clear, simple, one-off plan you can follow and tick off.
 Live Gemini answers cost whatever Google charges under the buyer's
 account, and they need the internet; the guide itself works offline.
